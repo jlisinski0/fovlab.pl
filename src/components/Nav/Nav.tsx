@@ -11,7 +11,7 @@ export default function Nav() {
 			<div className='relative flex items-center justify-between w-full h-full'>
 				<div className='flex items-center shrink-0 z-10'>
 					<Link href='/'>
-						<Image src={logo} alt='logo napis fov' />
+						<Image className='hover:scale-115 duration-300 transition-transform' src={logo} alt='logo napis fov' />
 					</Link>
 				</div>
 

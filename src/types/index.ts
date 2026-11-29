@@ -20,3 +20,13 @@ export type footerItemsType = {
 	name: string
 	href?: string
 }
+
+export type blogBlocksItemsType = {
+	id: number
+	heading: string
+	img: StaticImageData
+	alt: string
+	href: string
+	description: string
+	date: string
+}

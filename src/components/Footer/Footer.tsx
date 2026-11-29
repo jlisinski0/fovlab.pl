@@ -19,7 +19,7 @@ export default function Footer() {
 
 			<div className='flex flex-col items-center text-center lg:items-start lg:text-left lg:flex-row gap-10 lg:gap-16'>
 				<ul className='text-white font-medium space-y-2'>
-					<li>Mapa</li>
+					<li>Nawgiacja</li>
 					{footerItemsOne.map(({ id, name, href }) => (
 						<li key={id} className='relative font-light hover:text-main duration-300 transition-colors'>
 							<a className='block' href={href}>
