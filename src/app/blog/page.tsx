@@ -1,4 +1,57 @@
 import BlogBlocks from './BlogBlocks'
+import { Metadata } from 'next'
+
+export const metadata: Metadata = {
+	title: 'Blog | FovLab',
+	description: `Blog FovLab - artykuły, poradniki i aktualności ze świata technologii, projektowania i tworzenia rozwiązań cyfrowych.`,
+
+	alternates: {
+		canonical: 'https://fovlab.pl/blog',
+	},
+
+	robots: {
+		index: true,
+		follow: true,
+	},
+
+	openGraph: {
+		type: 'website',
+		title: 'Blog | FovLab',
+		description: `Blog FovLab - artykuły, poradniki i aktualności ze świata technologii, projektowania i tworzenia rozwiązań cyfrowych.`,
+		url: 'https://fovlab.pl/blog',
+	},
+
+	twitter: {
+		card: 'summary_large_image',
+		title: 'Blog | FovLab',
+		description: `Blog FovLab - artykuły, poradniki i aktualności ze świata technologii, projektowania i tworzenia rozwiązań cyfrowych.`,
+	},
+
+	icons: {
+		icon: [
+			{ url: '/favicon.ico', sizes: 'any' },
+			{ url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+			{ url: '/favicon.svg', type: 'image/svg+xml' },
+		],
+		apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+		other: [
+			{
+				rel: 'android-chrome-192x192',
+				url: '/web-app-manifest-192x192.png',
+				sizes: '192x192',
+				type: 'image/png',
+			},
+			{
+				rel: 'android-chrome-512x512',
+				url: '/web-app-manifest-512x512.png',
+				sizes: '512x512',
+				type: 'image/png',
+			},
+		],
+	},
+
+	manifest: '/site.webmanifest',
+}
 
 export default function blog() {
 	return (

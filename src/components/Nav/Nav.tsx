@@ -7,7 +7,7 @@ import Link from 'next/link'
 
 export default function Nav() {
 	return (
-		<nav className='fixed top-5 left-1/2 -translate-x-1/2 z-50 flex items-center h-20 w-[calc(100%-2.5rem)] md:max-w-200 px-4 bg-white/10 backdrop-blur-3xl rounded-2xl border'>
+		<nav className='fixed top-5 left-1/2 -translate-x-1/2 z-50 flex items-center h-20 w-[calc(100%-2.5rem)] md:max-w-200 px-4 bg-black/90  backdrop-blur-3xl rounded-2xl border'>
 			<div className='relative flex items-center justify-between w-full h-full'>
 				<div className='flex items-center shrink-0 z-10'>
 					<Link href='/'>

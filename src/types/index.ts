@@ -30,3 +30,10 @@ export type blogBlocksItemsType = {
 	description: string
 	date: string
 }
+
+export type policyItem = {
+	id: number
+	heading: string
+	text: string
+	text2?: string
+}

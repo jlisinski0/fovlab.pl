@@ -30,7 +30,7 @@ export default function Footer() {
 				</ul>
 
 				<ul className='text-white font-medium space-y-2'>
-					<li>Kontakt</li>
+					<li>Inne</li>
 					{footerItemsTwo.map(({ id, name, href }) => (
 						<li key={id} className='relative font-light hover:text-main duration-300 transition-colors'>
 							<a className='block' href={href}>

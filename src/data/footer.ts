@@ -34,4 +34,9 @@ export const footerItemsTwo: footerItemsType[] = [
 		name: 'Numer telefonu',
 		href: '/#kontakt',
 	},
+	{
+		id: 3,
+		name: 'Polityka prywatności',
+		href: '/polityka-prywatnosci',
+	},
 ]
